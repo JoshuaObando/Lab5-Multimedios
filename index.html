@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laboratorio 5</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <div class="app-wrapper">
+
+    <header class="app-header">
+      <div class="header-top">
+        <span class="label-chip">DOM Moderno</span>
+        <h1 class="app-title">Mis Tareas</h1>
+      </div>
+      <!-- Contador de tareas  -->
+      <div class="counter-block">
+        <span id="contador" class="counter-num">0</span>
+        <span class="counter-label">pendientes</span>
+      </div>
+    </header>
+
+    <!-- Formulario para la nueva tarea -->
+    <div class="input-row">
+      <input
+        type="text"
+        id="inputTarea"
+        class="task-input"
+        placeholder="Escribe una nueva tarea..."
+        maxlength="120"
+      />
+      <button id="btnAgregar" class="btn-add">Agregar</button>
+    </div>
+
+    <!-- Mensaje de error -->
+    <p id="mensajeError" class="error-msg hidden">⚠ No puedes agregar una tarea vacía.</p>
+
+    <!-- Lista de tareas -->
+    <ul id="listaTareas" class="task-list"></ul>
+
+    <!-- Estado vacío -->
+    <div id="estadoVacio" class="empty-state">
+      
+      <p>No hay tareas por hacer. ¡Añade una arriba!</p>
+    </div>
+
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
